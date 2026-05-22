@@ -1,0 +1,11 @@
+numpy>=1.24
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.7
+pyyaml>=6.0
+tqdm>=4.66
+joblib>=1.3
+h5py>=3.9        # only needed for the real-RF (iq_heavy_tail) path
+# rpy2>=3.5      # OPTIONAL: enables the PMM2/PMM3 comparison columns via the
+#                # R package EstemPMM (CRAN). All PATP/Huber/OLS results and every
+#                # figure reproduce in pure Python without R.

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# regenerated outputs (compare against expected_results/ instead)
+results_patp_mc/
+results_patp_platy/
+results_patp_real/
+figures_patp_mc/
+figures_patp_platy/
+figures_patp_real/
+results/
